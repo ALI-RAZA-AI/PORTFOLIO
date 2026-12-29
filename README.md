@@ -6,6 +6,7 @@ Personal portfolio website: a 3D robot that follows the cursor, animated project
 
 - `index.html`: the whole page (HTML, CSS and JavaScript)
 - `images.js`: the photos used on the page
+- `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`: the browser tab and phone icons
 
 ## Run it
 
